@@ -1,1 +1,80 @@
-
+{
+  "version": "1.0",
+  "system": "Region -> Recognition -> Boss Encounter",
+  "recognitionRanks": ["Unknown", "Recognized", "Respected", "Influential", "Legendary"],
+  "notes": "ETs follow the game's class standards: Pro Mod 5.8, Pro Stock 6.5, Funny Car 3.9, Top Fuel 3.7. 9.82 is the HUD best time. 4.05 and 4.19 are the State Line Nationals times.",
+  "bosses": [
+    {
+      "id": "WR-BOSS-001",
+      "name": "The Scrapper",
+      "region": "Forest City, Rutherford County, NC",
+      "recognitionRequired": "Unknown",
+      "difficulty": "Rookie",
+      "vehicle": {"name": "1983 Pickup", "class": "Street", "etSeconds": 9.82},
+      "line": "Everybody starts with something somebody else threw away."
+    },
+    {
+      "id": "WR-BOSS-002",
+      "name": "Detroit Machine",
+      "region": "Detroit Machine Realm",
+      "recognitionRequired": "Recognized",
+      "difficulty": "Pro",
+      "vehicle": {"name": "Pro Stock, black and gold", "class": "Pro Stock", "etSeconds": 6.50},
+      "line": "Built in Detroit. Proven on the strip."
+    },
+    {
+      "id": "WR-BOSS-003",
+      "name": "State Line King",
+      "region": "State Line Dragway",
+      "recognitionRequired": "Recognized",
+      "difficulty": "Pro",
+      "vehicle": {"name": "Pro Mod, purple", "class": "Pro Mod", "etSeconds": 5.80},
+      "line": "Next stop on the climb."
+    },
+    {
+      "id": "WR-BOSS-004",
+      "name": "Vegas Dreamer",
+      "region": "Las Vegas Dream Circuit",
+      "recognitionRequired": "Respected",
+      "difficulty": "Elite",
+      "vehicle": {"name": "Funny Car", "class": "Funny Car", "etSeconds": 3.90},
+      "line": "Bright lights. Loud car. No fear."
+    },
+    {
+      "id": "WR-BOSS-005",
+      "name": "Hunnybutts",
+      "region": "Hunnybutts Racing",
+      "recognitionRequired": "Respected",
+      "difficulty": "Elite",
+      "vehicle": {"name": "Funny Car, purple with pink letters", "class": "Funny Car", "etSeconds": 4.05},
+      "line": "Loud, funny, and faster than you think."
+    },
+    {
+      "id": "WR-BOSS-006",
+      "name": "Chicago Shadow",
+      "region": "Chicago Shadow Archive",
+      "recognitionRequired": "Influential",
+      "difficulty": "Elite",
+      "vehicle": {"name": "Dodge Charger R/T", "class": "Pro Stock", "etSeconds": 6.50},
+      "line": "You never see it coming. That is the point."
+    },
+    {
+      "id": "WR-BOSS-007",
+      "name": "Flesh Frontier",
+      "region": "Fort Worth Flesh Frontier",
+      "recognitionRequired": "Influential",
+      "difficulty": "Elite",
+      "vehicle": {"name": "Top Fuel Dragster", "class": "Top Fuel", "etSeconds": 4.19},
+      "line": "The frontier does not forgive."
+    },
+    {
+      "id": "WR-BOSS-008",
+      "name": "THE REAPER",
+      "region": "The Strip",
+      "recognitionRequired": "Legendary",
+      "difficulty": "Apex",
+      "vehicle": {"name": "Reaper RX, black skull Challenger", "class": "Top Fuel", "etSeconds": 3.70},
+      "line": "EVERY BUILDER MEETS THE REAPER."
+    }
+  ]
+}
